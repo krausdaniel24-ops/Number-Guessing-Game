@@ -1,0 +1,8 @@
+CREATE TABLE IF NOT EXISTS Highscore(
+    ID INTEGER,
+    UserName TEXT NOT NULL,
+    Guesses INTEGER NOT NULL,
+    PRIMARY KEY(ID)
+);
+
+
