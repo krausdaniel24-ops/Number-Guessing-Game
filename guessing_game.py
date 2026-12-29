@@ -1,5 +1,6 @@
 """A simple number guessing game for the terminal."""
 import random
+from database import save_score, show_scores
 
 # Pick a random number between 0 and 100
 number = random.randint(0, 100)
@@ -26,6 +27,8 @@ while True:
     # Correct guess, end the game
     if guess == number:
         print("Sie haben die gesuchte Zahl", number, "in", count, "Versuchen erraten!")
+        save_score(name, count)
+        show_scores()
         break
     
     # Give a hint
