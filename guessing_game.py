@@ -5,6 +5,10 @@ import random
 number = random.randint(0, 100)
 print(3*"-","Willkommen zu dem Zahlen-Erraten-Spiel!",3*"-")
 
+# Player-Name input
+name = input("Geben sie Ihren Namen ein:")
+
+
 # Count the attempts
 count = 0
 while True:
