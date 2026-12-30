@@ -1,6 +1,10 @@
 """A simple number guessing game for the terminal."""
 import random
-from database import save_score, show_scores
+
+from database import init_db, save_score, show_scores
+
+#Create the table if it is missing
+init_db()
 
 # Pick a random number between 0 and 100
 number = random.randint(0, 100)
